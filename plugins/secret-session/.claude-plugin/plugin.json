@@ -1,0 +1,6 @@
+{
+  "name": "secret-session",
+  "version": "0.1.1",
+  "description": "기록이 남지 않는 시크릿 세션 명령 claude-secret 을 PowerShell 에 설치하는 /secret-setup 명령",
+  "author": { "name": "team" }
+}

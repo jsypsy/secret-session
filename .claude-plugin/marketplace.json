@@ -1,0 +1,12 @@
+{
+  "name": "secret-session",
+  "description": "기록이 남지 않는 Claude Code 시크릿 세션",
+  "owner": { "name": "jsy" },
+  "plugins": [
+    {
+      "name": "secret-session",
+      "source": "./plugins/secret-session",
+      "description": "기록이 남지 않는 시크릿 세션 명령 claude-secret 을 PowerShell 에 설치하는 /secret-setup 명령"
+    }
+  ]
+}
